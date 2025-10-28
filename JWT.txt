@@ -1,0 +1,10 @@
+Based on access control we have 2 categories of routes
+
+1. Public -> can be accessed by anyone
+2. Protected -> can only be accessed by authenticated users
+
+history:
+1. Enter email and password at every request call 
+   Problem -> User experience is very very Bad
+
+2. IP address
